@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-slate-950 text-slate-100;
+  }
+}
+
+@layer components {
+  .gradient-text {
+    @apply bg-gradient-to-r from-blue-400 via-indigo-400 to-blue-500 bg-clip-text text-transparent;
+  }
+
+  .section-title {
+    @apply text-4xl md:text-5xl font-bold mb-4 text-slate-100;
+  }
+
+  .section-divider {
+    @apply w-24 h-1 bg-gradient-to-r from-blue-500 to-indigo-600;
+  }
+
+  .card-dark {
+    @apply bg-slate-800/50 border border-slate-700 rounded-xl p-8 hover:border-blue-500 transition-all duration-300;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-8 py-3 bg-gradient-to-r from-blue-500 to-indigo-600 hover:from-blue-600 hover:to-indigo-700 text-white font-semibold rounded-lg transition-all duration-300 transform hover:scale-105;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-8 py-3 border-2 border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 font-semibold rounded-lg transition-all duration-300;
+  }
+
+  .tech-badge {
+    @apply px-3 py-1 bg-slate-700/50 text-blue-300 text-sm rounded-full border border-slate-600 hover:border-blue-500 transition-colors;
+  }
+}
+
+/* Scroll bar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3b82f6;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1e40af;
+}
